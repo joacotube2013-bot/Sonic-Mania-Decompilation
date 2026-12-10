@@ -95,3 +95,4 @@ jobs:
         with:
           name: mania-linux
           path: artifacts
+
